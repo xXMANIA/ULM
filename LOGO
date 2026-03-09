@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BE UNLIMITED</title>
+
+<style>
+
+body{
+margin:0;
+background:#000;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.hero{
+padding:80px 20px;
+}
+
+.logo{
+width:200px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:50px;
+letter-spacing:4px;
+}
+
+.tag{
+color:#ff7aa8;
+font-size:22px;
+margin-bottom:40px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff7aa8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.gallery{
+margin-top:60px;
+}
+
+.gallery img{
+width:250px;
+margin:15px;
+border-radius:12px;
+}
+
+.banner{
+width:80%;
+max-width:900px;
+margin-top:60px;
+border-radius:15px;
+}
+
+footer{
+margin-top:80px;
+padding:20px;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<img src="logo-blanc.png" class="logo">
+
+<h1>UNLIMITED</h1>
+
+<p class="tag">#BE UNLIMITED</p>
+
+<a href="#" class="btn">Découvrir la marque</a>
+
+</section>
+
+
+<section class="gallery">
+
+<img src="logo-blanc.png">
+<img src="logo-rose.png">
+
+</section>
+
+
+<img src="banner.png" class="banner">
+
+
+<footer>
+© 2026 BE UNLIMITED
+</footer>
+
+</body>
+</html>
